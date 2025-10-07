@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B58FFDA-B954-4762-B0E7-E9C05508BC9E}|KisiAramaApp\\KisiAramaApp.csproj|C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\kisiaramaapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4B58FFDA-B954-4762-B0E7-E9C05508BC9E}|KisiAramaApp\\KisiAramaApp.csproj|solutionrelative:kisiaramaapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B58FFDA-B954-4762-B0E7-E9C05508BC9E}|KisiAramaApp\\KisiAramaApp.csproj|C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\kisiaramaapp\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4B58FFDA-B954-4762-B0E7-E9C05508BC9E}|KisiAramaApp\\KisiAramaApp.csproj|solutionrelative:kisiaramaapp\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B58FFDA-B954-4762-B0E7-E9C05508BC9E}|KisiAramaApp\\KisiAramaApp.csproj|c:\\users\\zeyne\\onedrive\\masa\u00FCst\u00FC\\kisiaramaapp\\kisiaramaapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B58FFDA-B954-4762-B0E7-E9C05508BC9E}|KisiAramaApp\\KisiAramaApp.csproj|solutionrelative:kisiaramaapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B58FFDA-B954-4762-B0E7-E9C05508BC9E}|KisiAramaApp\\KisiAramaApp.csproj|c:\\users\\zeyne\\onedrive\\masa\u00FCst\u00FC\\kisiaramaapp\\kisiaramaapp\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B58FFDA-B954-4762-B0E7-E9C05508BC9E}|KisiAramaApp\\KisiAramaApp.csproj|solutionrelative:kisiaramaapp\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B58FFDA-B954-4762-B0E7-E9C05508BC9E}|KisiAramaApp\\KisiAramaApp.csproj|c:\\users\\zeyne\\onedrive\\masa\u00FCst\u00FC\\kisiaramaapp\\kisiaramaapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B58FFDA-B954-4762-B0E7-E9C05508BC9E}|KisiAramaApp\\KisiAramaApp.csproj|solutionrelative:kisiaramaapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B58FFDA-B954-4762-B0E7-E9C05508BC9E}|KisiAramaApp\\KisiAramaApp.csproj|c:\\users\\zeyne\\onedrive\\masa\u00FCst\u00FC\\kisiaramaapp\\kisiaramaapp\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B58FFDA-B954-4762-B0E7-E9C05508BC9E}|KisiAramaApp\\KisiAramaApp.csproj|solutionrelative:kisiaramaapp\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\KisiAramaApp\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "KisiAramaApp\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\KisiAramaApp\\Form1.Designer.cs",
+              "RelativeToolTip": "KisiAramaApp\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T15:37:31.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\KisiAramaApp\\Form1.cs",
+              "RelativeDocumentMoniker": "KisiAramaApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\KisiAramaApp\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "KisiAramaApp\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T12:56:40.791Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DB.cs",
+              "DocumentMoniker": "C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\KisiAramaApp\\DB.cs",
+              "RelativeDocumentMoniker": "KisiAramaApp\\DB.cs",
+              "ToolTip": "C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\KisiAramaApp\\DB.cs",
+              "RelativeToolTip": "KisiAramaApp\\DB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T13:13:51.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\KisiAramaApp\\Form1.cs",
+              "RelativeDocumentMoniker": "KisiAramaApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\KisiAramaApp\\Form1.cs",
+              "RelativeToolTip": "KisiAramaApp\\Form1.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAkwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T13:20:10.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\KisiAramaApp\\Form2.cs",
+              "RelativeDocumentMoniker": "KisiAramaApp\\Form2.cs",
+              "ToolTip": "C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\KisiAramaApp\\Form2.cs [Tasar\u0131m]",
+              "RelativeToolTip": "KisiAramaApp\\Form2.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T13:05:07.598Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\KisiAramaApp\\Form2.cs",
+              "RelativeDocumentMoniker": "KisiAramaApp\\Form2.cs",
+              "ToolTip": "C:\\Users\\zeyne\\OneDrive\\Masa\u00FCst\u00FC\\KisiAramaApp\\KisiAramaApp\\Form2.cs",
+              "RelativeToolTip": "KisiAramaApp\\Form2.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwDUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T13:10:04.2Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
